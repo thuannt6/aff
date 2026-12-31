@@ -11,34 +11,25 @@
       "imageUrl": "https://raw.githubusercontent.com/thuannt6/aff/main/cn-11134207-820l4-muhgv87dcrnm09.webp",
       "url": "https://s.shopee.vn/2BHf05EkAz"
     },{
-      "id": "shopee-product-11",
-      "title": "Sản phẩm mẫu 1",
-      "benefit": "Ưu đãi mẫu",
-      "imageUrl": "affiliate_images/product-1.png",
-      "url": "https://s.shopee.vn/6fk3PztIjW"
-    },
-    {
       "id": "shopee-product-2",
-      "title": "Sản phẩm mẫu 2",
-      "benefit": "Ưu đãi mẫu",
-      "imageUrl": "affiliate_images/product-2.png",
-      "url": "https://s.shopee.vn/4VfYq3WZRy"
-    },
-    {
-      "id": "shopee-product-22",
-      "title": "Sản phẩm mẫu 2",
-      "benefit": "Ưu đãi mẫu",
-      "benefitEn": "Sample offer",
-      "imageUrl": "affiliate_images/product-2.png",
-      "url": "https://s.shopee.vn/4VfYq3WZRy"
+      "title": "Bàn Phím Bluetooth iOS/Android",
+      "benefit": "Giảm 5k₫",
+      "imageUrl": "https://raw.githubusercontent.com/thuannt6/aff/main/vn-11134207-7r98o-lrvp04cws0bd77.webp",
+      "url": "https://s.shopee.vn/1LiY1B1gHq"
     },
     {
       "id": "shopee-product-3",
-      "title": "Sản phẩm mẫu 3",
-      "titleEn": "Sample product 3",
-      "benefit": "Ưu đãi mẫu",
-      "imageUrl": "affiliate_images/product-3.png",
-      "url": "https://s.shopee.vn/2Lb4G6qNyb"
+      "title": "Camera Hành Trình Mini Góc rộng 180 độ",
+      "benefit": "Giảm 10%",
+      "imageUrl": "https://raw.githubusercontent.com/thuannt6/aff/main/vn-11134207-7ras8-mbg97aa6yclgfe.webp",
+      "url": "https://s.shopee.vn/4VfZnKgw8O"
+    },
+    {
+      "id": "shopee-product-4",
+      "title": "Sạc Dựng Phòng 30000mAh 2 Cổng Sạc Nhanh 4 Đầu Sạc",
+      "benefit": "Phí ship 0₫",
+      "imageUrl": "https://raw.githubusercontent.com/thuannt6/aff/main/vn-11134207-81ztc-mosltly0nea598.webp",
+      "url": "https://s.shopee.vn/3Vn2biIx78"
     }
   ]
 }
