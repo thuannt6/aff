@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "sample": true,
+  "items": [
+    {
+      "id": "shopee-product-1",
+      "title": "Sản phẩm mẫu 1",
+      "titleEn": "Sample product 1",
+      "benefit": "Ưu đãi mẫu",
+      "benefitEn": "Sample offer",
+      "imageUrl": "affiliate_images/product-1.png",
+      "url": "https://s.shopee.vn/6fk3PztIjW"
+    },
+    {
+      "id": "shopee-product-2",
+      "title": "Sản phẩm mẫu 2",
+      "titleEn": "Sample product 2",
+      "benefit": "Ưu đãi mẫu",
+      "benefitEn": "Sample offer",
+      "imageUrl": "affiliate_images/product-2.png",
+      "url": "https://s.shopee.vn/4VfYq3WZRy"
+    },
+    {
+      "id": "shopee-product-3",
+      "title": "Sản phẩm mẫu 3",
+      "titleEn": "Sample product 3",
+      "benefit": "Ưu đãi mẫu",
+      "benefitEn": "Sample offer",
+      "imageUrl": "affiliate_images/product-3.png",
+      "url": "https://s.shopee.vn/2Lb4G6qNyb"
+    }
+  ]
+}
