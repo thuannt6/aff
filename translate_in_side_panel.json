@@ -1,6 +1,8 @@
 {
   "schemaVersion": 1,
-  "sample": true,
+  "sample": false,
+  "cacheTtlSeconds": 3600,
+  "rotationSeconds": 75,
   "items": [
     {
       "id": "shopee-product-1",
